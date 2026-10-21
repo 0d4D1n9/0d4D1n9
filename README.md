@@ -1,6 +1,6 @@
 <img src="assets/banner.gif" width="100%" alt="banner">
 
-Hi, I'm Zaky 👋
+Hi, I'm Ding
 
 I’m a UI/UX Designer who believes that a good interface feels intuitive, not complicated. I like to start with the user’s problem, refine it through research and wireframes, and then develop it into a cohesive design in Figma. My other role is as a Front-End Developer: I love seeing the designs I create come to life in the browser, with spacing, colors, and interactions that stay true to the original design.
 
