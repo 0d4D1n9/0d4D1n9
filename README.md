@@ -1,4 +1,4 @@
-<img src="assets/banner.gif" width="100%" alt="banner">
+<img src="assets/Bruno Pixels.gif" width="100%" alt="banner">
 
 Hi, I'm Ding
 
